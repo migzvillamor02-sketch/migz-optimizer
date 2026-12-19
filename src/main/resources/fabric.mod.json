@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "migz_optimizer",
+  "version": "${version}",
+  "name": "Migz Optimizer",
+  "description": "FPS boost, lag reduction and PvP-friendly settings in one tiny mod.",
+  "authors": ["Migz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.migz.optimizer.MigzOptimizer"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
